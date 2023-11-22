@@ -1,0 +1,1 @@
+Detalhes sobre o plugin e as configurações do mesmo.
