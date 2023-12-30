@@ -1,0 +1,1 @@
+Na wiki você encontrará detalhes sobre as funcionalidades do plugin. Acesse as páginas ao lado para saber mais.
