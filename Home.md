@@ -1,1 +1,1 @@
-Welcome to the autopix wiki!
+Navegue nas páginas para tirar dúvidas.
